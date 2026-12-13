@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>geminifeverhere — 亚马逊运营 & 开源工具作者</title>
+<meta name="description" content="geminifeverhere 的个人主页：亚马逊全站点运营经验，开源 Listing 合规自检工具 Listing Guard 2026 作者。">
+<style>
+  :root{
+    --bg:#FFF7ED; --card:#FFFFFF; --ink:#1E293B; --muted:#64748B;
+    --amber:#D97706; --amber-soft:#FEF3C7; --indigo:#4F46E5; --indigo-soft:#EEF2FF;
+    --teal:#0D9488; --rose:#E11D48; --border:#FDE68A;
+    --shadow:0 10px 30px -12px rgba(217,119,6,.25);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+    background:var(--bg);
+    background-image:radial-gradient(ellipse 80% 40% at 50% 0%,rgba(245,158,11,.18),transparent 70%);
+    color:var(--ink);line-height:1.7;min-height:100vh;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:56px 20px 40px}
+  .hero{text-align:center;margin-bottom:40px}
+  .avatar{
+    width:92px;height:92px;margin:0 auto 18px;border-radius:28px;
+    background:linear-gradient(135deg,#FBBF24,#D97706);
+    display:flex;align-items:center;justify-content:center;
+    font-size:44px;box-shadow:var(--shadow);
+  }
+  h1{font-size:32px;letter-spacing:-.01em}
+  .tagline{color:var(--muted);margin-top:8px;font-size:16px}
+  .badges{margin-top:16px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+  .badge{
+    font-size:13px;font-weight:600;padding:4px 14px;border-radius:999px;
+    background:var(--amber-soft);color:#92400E;border:1px solid var(--border);
+  }
+  .badge.indigo{background:var(--indigo-soft);color:var(--indigo);border-color:#C7D2FE}
+  .badge.teal{background:#F0FDFA;color:var(--teal);border-color:#99F6E4}
+  h2{font-size:20px;margin:36px 0 16px}
+  .project{
+    background:var(--card);border:1px solid var(--border);border-radius:20px;
+    padding:28px;box-shadow:var(--shadow);
+  }
+  .project-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .project-icon{
+    width:52px;height:52px;border-radius:14px;flex-shrink:0;
+    background:linear-gradient(135deg,#FBBF24,#D97706);
+    display:flex;align-items:center;justify-content:center;font-size:26px;
+  }
+  .project h3{font-size:21px}
+  .project .en{color:var(--muted);font-size:14px}
+  .project p{margin-top:14px;color:#334155}
+  .features{margin:14px 0 4px 20px;color:#334155}
+  .features li{margin:4px 0}
+  .actions{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+  .btn{
+    display:inline-block;padding:11px 24px;border-radius:12px;font-weight:700;
+    font-size:15px;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease;
+  }
+  .btn:hover{transform:translateY(-1px)}
+  .btn-primary{background:linear-gradient(135deg,#F59E0B,#D97706);color:#fff;box-shadow:0 8px 20px -8px rgba(217,119,6,.6)}
+  .btn-ghost{background:#fff;color:var(--ink);border:1.5px solid #E2E8F0}
+  .about{background:var(--card);border:1px solid #F1F5F9;border-radius:20px;padding:28px}
+  .about p{color:#334155}
+  .about p+p{margin-top:12px}
+  footer{text-align:center;color:var(--muted);font-size:14px;margin-top:48px}
+  footer a{color:var(--amber);font-weight:600;text-decoration:none}
+  @media (max-width:600px){
+    .wrap{padding:40px 16px 32px}
+    h1{font-size:26px}
+    .project,.about{padding:22px}
+    .btn{flex:1;text-align:center}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="avatar" aria-hidden="true">🛡️</div>
+    <h1>geminifeverhere</h1>
+    <p class="tagline">亚马逊运营 · 把踩过的坑做成免费工具</p>
+    <div class="badges">
+      <span class="badge">亚马逊全站点运营经验</span>
+      <span class="badge indigo">开源工具作者</span>
+      <span class="badge teal">Listing 合规</span>
+    </div>
+  </header>
+
+  <h2>🚀 我的开源项目</h2>
+  <section class="project">
+    <div class="project-head">
+      <div class="project-icon" aria-hidden="true">🛡️</div>
+      <div>
+        <h3>Listing Guard 2026</h3>
+        <div class="en">Amazon Listing 合规与全字段自检工作台</div>
+      </div>
+    </div>
+    <p>专为亚马逊卖家和运营打造的 2026 新规 Listing 实时合规自检工具。把标题、商品亮点、五点描述、商品描述和后台搜索词粘贴进去，提交前先自查一遍，少踩坑、少被拒。</p>
+    <ul class="features">
+      <li>10 大站点 + 简体 / 繁體 / English / 日本語四种界面</li>
+      <li>标题 75 字符、亮点 125 字符、后台词字节上限实时监控</li>
+      <li>9 大类违规词扫描：EPA、FDA、刷评、引流、商标误用……</li>
+      <li>一键清洗后台搜索词，五点整段粘贴自动拆分</li>
+      <li>纯本地运行，Listing 内容绝不上传，断网也能用</li>
+    </ul>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://geminifeverhere.github.io/amazon-listing-guard/">👉 打开工具，免费使用</a>
+      <a class="btn btn-ghost" href="https://github.com/geminifeverhere/amazon-listing-guard">⭐ GitHub 仓库</a>
+    </div>
+  </section>
+
+  <h2>👋 关于我</h2>
+  <section class="about">
+    <p>我是一名亚马逊运营，北美、欧洲、日本、澳洲、印度、中东等站点都做过。日常工作中最头疼的就是 Listing 提交前反复核对字符数、字节数和违禁词——一个词没注意，轻则被拒，重则下架。</p>
+    <p>所以我把自己的自检经验做成了 Listing Guard，免费开源给所有运营同行。如果你在使用中发现漏网的违禁词，或者有想要的新功能，欢迎到仓库的 Issues 里告诉我，一起把它做得更好。</p>
+  </section>
+
+  <footer>
+    <p>© 2026 geminifeverhere · <a href="https://github.com/geminifeverhere">GitHub</a> · 工具检测结果仅供参考，请以亚马逊卖家平台最新政策为准</p>
+  </footer>
+</div>
+</body>
+</html>
